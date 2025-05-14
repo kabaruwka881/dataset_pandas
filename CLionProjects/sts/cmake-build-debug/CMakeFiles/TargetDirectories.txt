@@ -1,0 +1,3 @@
+/Users/denkabaruhin/CLionProjects/sts/cmake-build-debug/CMakeFiles/sts.dir
+/Users/denkabaruhin/CLionProjects/sts/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/denkabaruhin/CLionProjects/sts/cmake-build-debug/CMakeFiles/rebuild_cache.dir
